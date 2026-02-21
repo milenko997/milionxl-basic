@@ -1,12 +1,5 @@
 import React from 'react';
 import { galleryImages } from '../data/mockData';
-import {
-  Carousel,
-  CarouselContent,
-  CarouselItem,
-  CarouselNext,
-  CarouselPrevious,
-} from './ui/carousel';
 
 export const Gallery = () => {
   return (
