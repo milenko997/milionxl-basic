@@ -145,3 +145,53 @@ All content is stored in `/app/frontend/src/data/mockData.js`:
 - Color scheme strictly follows gold (#D4AF37) and dark gray (#2B2B2B) as requested
 - No backend implementation needed per user requirements
 - Google Maps embed URL is placeholder (Empire State Building) - needs to be replaced with actual location
+
+---
+
+## Update: Converted to Plain HTML/CSS/JS (Dec 22, 2025)
+
+### Changes Made
+- Converted React application to vanilla HTML, CSS, and JavaScript
+- Changed gallery from carousel/slider to regular grid layout
+- Removed all framework dependencies
+- Self-contained website with no build process required
+
+### New File Structure
+```
+/app/simple-site/
+├── index.html          # Main HTML file (all content)
+├── css/
+│   └── style.css      # All styles
+├── js/
+│   └── script.js      # JavaScript functionality
+└── README.md           # Documentation
+```
+
+### Features
+- Pure HTML5/CSS3/JavaScript (no frameworks)
+- Fully responsive (mobile, tablet, desktop)
+- Regular grid gallery (8 images with hover effects)
+- Mobile hamburger menu
+- Smooth scrolling navigation
+- Fixed header with scroll effect
+- Fade-in animations on scroll
+- Google Maps integration
+- All the same sections as React version
+
+### File Locations
+- **Website files**: `/app/simple-site/`
+- **Zip download**: `/app/caffe-milion-xl-website.zip` (10KB)
+- **Live preview**: `https://coffee-one-page.preview.emergentagent.com/simple-site/`
+
+### How to Download
+Since there's no direct download button on Emergent platform, you can:
+1. Use the VS Code editor to view and copy individual files from `/app/simple-site/`
+2. Connect GitHub to export the entire project
+3. Files are also available in `/app/frontend/public/simple-site/` for preview
+
+### Deployment Ready
+Can be deployed to any static hosting:
+- GitHub Pages
+- Netlify
+- Vercel
+- Any web host (just upload files)
