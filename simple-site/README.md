@@ -28,9 +28,11 @@ simple-site/
 2. **Hero**: Full-screen hero section with call-to-action
 3. **About**: Story and highlights (4 feature cards)
 4. **Gallery**: 8-image grid gallery with hover effects
-5. **Reviews**: 6 customer testimonials with ratings
-6. **Contact**: Phone, address, hours, and embedded Google Map
-7. **Footer**: Brand info, quick links, contact details, opening hours
+5. **Gaming Room**: Premium gaming area showcase with 6 images and 3 feature cards
+6. **Instagram Feed**: Mock Instagram feed with 6 posts and social stats
+7. **Reviews**: 6 customer testimonials with ratings
+8. **Contact**: Phone, address, hours, and embedded Google Map
+9. **Footer**: Brand info, quick links, contact details, opening hours
 
 ## How to Use
 
@@ -57,8 +59,16 @@ All content is directly in `index.html`:
 - Hero text
 - About section text
 - Gallery images (change image URLs)
+- Gaming room images and descriptions
+- Instagram feed (replace with Instagram embed widget for live feed)
 - Reviews (update customer testimonials)
 - Opening hours
+
+### Instagram Feed
+The Instagram section currently shows mock posts. To display live Instagram posts:
+1. Use Instagram's official embed code
+2. Or use a third-party Instagram feed widget
+3. Update the `@caffemilionxl` handle with your actual Instagram username
 
 ## Browser Compatibility
 
