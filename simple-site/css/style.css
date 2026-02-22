@@ -885,6 +885,23 @@ section {
         grid-template-columns: 1fr;
     }
 
+    .gaming-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gaming-item.featured {
+        grid-column: span 1;
+        grid-row: span 1;
+    }
+
+    .instagram-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gaming-info {
+        grid-template-columns: 1fr;
+    }
+
     section {
         padding: 60px 0;
     }
@@ -896,6 +913,10 @@ section {
     }
 
     .highlights-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .instagram-grid {
         grid-template-columns: 1fr;
     }
 }
